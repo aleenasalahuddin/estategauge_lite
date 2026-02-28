@@ -2,7 +2,7 @@
 
 **AI-Powered Real Estate Valuation Engine**  
 Pre-revenue, white-label AI infrastructure for property valuation.
-<img width="1893" height="831" alt="Screenshot Capture - 2026-02-28 - 00-13-35" src="https://github.com/user-attachments/assets/d4085e70-4568-4f32-b1e7-fc5e578617e1" />
+<img width="1908" height="813" alt="chrome-capture-2026-02-27" src="https://github.com/user-attachments/assets/3dcb27d8-01c6-449b-85c7-66fd273dd94c" />
 
 ---
 
